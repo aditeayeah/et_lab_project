@@ -1,0 +1,151 @@
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--gap-md);
+  margin-bottom: var(--gap-xl);
+}
+
+.stat-card {
+  padding: var(--gap-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: all var(--t-base);
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--brand);
+}
+
+.stat-card__icon {
+  color: var(--brand);
+}
+
+.stat-card__val {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.stat-card__label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Tabs */
+.dashboard-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: var(--gap-lg);
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: var(--gap-md);
+}
+
+.dashboard-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: var(--r-pill);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: none;
+  border: 1px solid transparent;
+  transition: all var(--t-fast);
+}
+
+.dashboard-tab:hover {
+  color: var(--text-primary);
+  background: var(--glass);
+}
+
+.dashboard-tab--active {
+  color: var(--brand);
+  background: var(--brand-glow);
+  border-color: rgba(255, 56, 92, 0.3);
+}
+
+/* Listings */
+.dashboard-listings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+.dashboard-listing {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  align-items: center;
+  gap: var(--gap-md);
+  padding: var(--gap-md);
+  border-radius: var(--r-lg);
+}
+
+.dashboard-listing__img {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: var(--r-md);
+}
+
+.dashboard-listing__info h3 {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.dashboard-listing__info p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.dashboard-listing__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+/* Reservations table */
+.reservations-table {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.reservations-table__head {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px 80px 100px 100px 80px;
+  padding: 10px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.reservations-table__row {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px 80px 100px 100px 80px;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-md);
+  transition: all var(--t-fast);
+}
+
+.reservations-table__row:hover {
+  background: var(--glass-hover);
+}
+
+@media (max-width: 900px) {
+  .dashboard-listing { grid-template-columns: 80px 1fr; }
+  .dashboard-listing__actions { grid-column: span 2; }
+  .reservations-table__head { display: none; }
+  .reservations-table__row {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}

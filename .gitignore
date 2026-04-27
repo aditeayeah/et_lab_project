@@ -1,0 +1,15 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+
+.DS_Store
+
+server/.mongodb-data/
+server/uploads/
+
+client/dist/
+client/.vite/
+
+.env
+server/.env.local
+client/.env.local

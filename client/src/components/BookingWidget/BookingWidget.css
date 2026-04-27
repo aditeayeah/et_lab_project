@@ -1,0 +1,139 @@
+.booking-widget {
+  padding: var(--gap-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+  position: sticky;
+  top: calc(var(--navbar-h) + 24px);
+}
+
+.booking-widget__price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.booking-widget__amount {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.booking-widget__per {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+/* Dates */
+.booking-widget__dates {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+
+.booking-widget__date-field {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.booking-widget__date-divider {
+  width: 1px;
+  height: 40px;
+  background: var(--glass-border);
+}
+
+.booking-widget__date-input {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  font-size: 14px !important;
+  box-shadow: none !important;
+}
+
+.booking-widget__date-input:focus {
+  box-shadow: none !important;
+}
+
+/* Guests */
+.booking-widget__guests {
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-md);
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.booking-widget__guests-ctrl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.booking-widget__counter-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--t-fast);
+}
+
+.booking-widget__counter-btn:hover:not(:disabled) {
+  background: var(--glass-hover);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.booking-widget__counter-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.booking-widget__guest-count {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Price breakdown */
+.booking-widget__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.booking-widget__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.booking-widget__row--total {
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+/* Reserve button */
+.booking-widget__reserve {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+  border-radius: var(--r-md);
+}
+
+.booking-widget__note {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+}

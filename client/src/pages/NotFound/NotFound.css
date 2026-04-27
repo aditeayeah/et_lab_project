@@ -1,0 +1,46 @@
+.notfound {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notfound__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: var(--gap-md);
+  padding: var(--gap-xl);
+}
+
+.notfound__emoji {
+  font-size: 80px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.notfound__code {
+  font-size: 120px;
+  font-weight: 900;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--brand), #ff9a6c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.notfound__title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.notfound__sub {
+  font-size: 15px;
+  color: var(--text-secondary);
+  max-width: 380px;
+}
